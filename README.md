@@ -8,7 +8,7 @@ analytics or telemetry of its own.
 ## What it uses
 
 - **Files and folders** that you browse are read on your computer, to show them and to do what you ask, such as copying.
-- **Servers and network computers**: when you connect to one, Folderoon sends it your login and the files you transfer.
+- **Servers and network computers**: when you connect to one, it receives your login (from Folderoon for servers, from Windows for network computers) and the files you transfer.
   These connections go directly from your computer to the one you chose. Opening the network list searches the local
   network for computers.
 
