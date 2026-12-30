@@ -1,6 +1,6 @@
 # Privacy policy of Folderoon
 
-Last updated: 2026-12-29
+Last updated: 2026-12-30
 
 Folderoon is a file manager. It does not send any information to its developer or to advertisers, and it has no accounts,
 analytics or telemetry of its own.
@@ -19,7 +19,8 @@ analytics or telemetry of its own.
 - Passwords, only if you tick **Remember password**. They are kept in Windows Credential Manager.
 - For network computers, Windows itself asks for the login and can remember it. Folderoon does not see or save it.
 
-Uninstalling Folderoon leaves these in place. To remove them, choose **Forget** for each server in the SSH menu, then delete
+Uninstalling the Microsoft Store version normally removes your settings, but not saved passwords. Uninstalling any other
+version leaves both in place. To remove everything yourself, choose **Forget** for each server in the SSH menu, then delete
 the folder `%LOCALAPPDATA%\Folderoon`.
 
 ## Microsoft
